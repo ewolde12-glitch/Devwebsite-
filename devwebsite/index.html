@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn web development with practical video lessons.">
+  <title>DevAcademy | Video Lessons</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="#top" aria-label="DevAcademy home">
+        <span class="logo-mark">&lt;/&gt;</span>
+        <span>DevAcademy</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links" id="nav-links">
+        <a class="active" href="#lessons">Lessons</a>
+        <a href="#paths">Learning Paths</a>
+        <a href="#community">Community</a>
+        <button class="theme-toggle" type="button" aria-label="Switch to dark theme">
+          <span class="theme-icon" aria-hidden="true">◐</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero container">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> Learn by building</p>
+        <h1>Build real skills with <em>video lessons.</em></h1>
+        <p class="hero-lede">Practical classes, clear explanations, and projects that turn beginners into confident developers.</p>
+        <div class="search-box" role="search">
+          <label class="sr-only" for="lesson-search">Search lessons</label>
+          <span aria-hidden="true">⌕</span>
+          <input id="lesson-search" type="search" placeholder="Search HTML, CSS, JavaScript...">
+        </div>
+      </div>
+
+      <div class="hero-art" aria-label="Learning progress illustration">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="progress-card">
+          <div class="progress-card-head">
+            <div>
+              <small>THIS WEEK</small>
+              <strong>4h 32m</strong>
+            </div>
+            <span>+18%</span>
+          </div>
+          <div class="progress-bars" aria-label="Weekly study activity">
+            <i style="--height:45%"></i>
+            <i style="--height:68%"></i>
+            <i style="--height:38%"></i>
+            <i style="--height:82%"></i>
+            <i style="--height:58%"></i>
+            <i style="--height:92%"></i>
+            <i style="--height:72%"></i>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="lessons container" id="lessons">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow"><span></span> Course library</p>
+          <h2>Popular lessons</h2>
+        </div>
+        <div class="filters" aria-label="Filter lessons">
+          <button class="filter active" type="button" data-filter="all">All</button>
+          <button class="filter" type="button" data-filter="html">HTML</button>
+          <button class="filter" type="button" data-filter="css">CSS</button>
+          <button class="filter" type="button" data-filter="javascript">JavaScript</button>
+        </div>
+      </div>
+
+      <div class="lesson-grid">
+        <article class="lesson-card" data-category="html" data-title="HTML semantic structure" data-video="https://www.youtube.com/embed/kN1XP-Bef7w">
+          <button class="lesson-preview preview-html" type="button" aria-label="Play HTML Semantic Structure lesson">
+            <span class="lesson-duration">18:24</span>
+            <span class="play-button" aria-hidden="true">▶</span>
+            <div class="code-window"><i></i><i></i><i></i><pre>&lt;main&gt;
+  &lt;section&gt;
+    &lt;h1&gt;Learn&lt;/h1&gt;
+  &lt;/section&gt;
+&lt;/main&gt;</pre></div>
+          </button>
+          <div class="lesson-meta">
+            <span>HTML · Beginner</span><span>12 lessons</span>
+          </div>
+          <h3>HTML: Semantic Structure</h3>
+          <div class="lesson-progress"><i style="width:68%"></i></div>
+        </article>
+
+        <article class="lesson-card" data-category="css" data-title="CSS grid layouts" data-video="https://www.youtube.com/embed/rg7Fvvl3taU">
+          <button class="lesson-preview preview-css" type="button" aria-label="Play CSS Grid Layouts lesson">
+            <span class="lesson-duration">24:10</span>
+            <span class="play-button" aria-hidden="true">▶</span>
+            <div class="grid-demo"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          </button>
+          <div class="lesson-meta">
+            <span>CSS · Intermediate</span><span>16 lessons</span>
+          </div>
+          <h3>CSS Grid: Modern Layouts</h3>
+          <div class="lesson-progress"><i style="width:36%"></i></div>
+        </article>
+
+        <article class="lesson-card" data-category="javascript" data-title="JavaScript fundamentals" data-video="https://www.youtube.com/embed/W6NZfCO5SIk">
+          <button class="lesson-preview preview-js" type="button" aria-label="Play JavaScript Fundamentals lesson">
+            <span class="lesson-duration">32:05</span>
+            <span class="play-button" aria-hidden="true">▶</span>
+            <div class="js-demo"><span>function</span> learn() {<br>&nbsp;&nbsp;return <b>“You can”</b>;<br>}</div>
+          </button>
+          <div class="lesson-meta">
+            <span>JavaScript · Beginner</span><span>20 lessons</span>
+          </div>
+          <h3>JavaScript Fundamentals</h3>
+          <div class="lesson-progress"><i style="width:82%"></i></div>
+        </article>
+
+        <article class="lesson-card" data-category="css" data-title="Responsive web design" data-video="https://www.youtube.com/embed/srvUrASNj0s">
+          <button class="lesson-preview preview-responsive" type="button" aria-label="Play Responsive Web Design lesson">
+            <span class="lesson-duration">21:48</span>
+            <span class="play-button" aria-hidden="true">▶</span>
+            <div class="device-demo"><div class="desktop-device"></div><div class="phone-device"></div></div>
+          </button>
+          <div class="lesson-meta">
+            <span>CSS · Beginner</span><span>14 lessons</span>
+          </div>
+          <h3>Responsive Web Design</h3>
+          <div class="lesson-progress"><i style="width:12%"></i></div>
+        </article>
+
+        <article class="lesson-card" data-category="javascript" data-title="DOM manipulation" data-video="https://www.youtube.com/embed/5fb2aPlgoys">
+          <button class="lesson-preview preview-dom" type="button" aria-label="Play DOM Manipulation lesson">
+            <span class="lesson-duration">27:16</span>
+            <span class="play-button" aria-hidden="true">▶</span>
+            <div class="dom-demo"><span>document</span><b>querySelector()</b><i></i></div>
+          </button>
+          <div class="lesson-meta">
+            <span>JavaScript · Intermediate</span><span>18 lessons</span>
+          </div>
+          <h3>DOM Manipulation</h3>
+          <div class="lesson-progress"><i style="width:44%"></i></div>
+        </article>
+
+        <article class="lesson-card" data-category="html" data-title="Accessible web pages" data-video="https://www.youtube.com/embed/e2nkq3h1P68">
+          <button class="lesson-preview preview-accessible" type="button" aria-label="Play Accessible Web Pages lesson">
+            <span class="lesson-duration">19:32</span>
+            <span class="play-button" aria-hidden="true">▶</span>
+            <div class="a11y-demo"><span aria-label="Accessibility">Aa</span><i>✓</i><i>✓</i><i>✓</i></div>
+          </button>
+          <div class="lesson-meta">
+            <span>HTML · Intermediate</span><span>10 lessons</span>
+          </div>
+          <h3>Building Accessible Pages</h3>
+          <div class="lesson-progress"><i style="width:20%"></i></div>
+        </article>
+
+        <article class="lesson-card" data-category="javascript" data-title="Asynchronous JavaScript" data-video="https://www.youtube.com/embed/PkZNo7MFNFg">
+          <button class="lesson-preview preview-async" type="button" aria-label="Play Async JavaScript lesson">
+            <span class="lesson-duration">35:40</span>
+            <span class="play-button" aria-hidden="true">▶</span>
+            <div class="async-demo"><span>async</span> <b>getData()</b><i>→</i><b>response</b></div>
+          </button>
+          <div class="lesson-meta">
+            <span>JavaScript · Advanced</span><span>15 lessons</span>
+          </div>
+          <h3>Async JavaScript &amp; APIs</h3>
+          <div class="lesson-progress"><i style="width:0%"></i></div>
+        </article>
+
+        <article class="lesson-card" data-category="css" data-title="CSS animations" data-video="https://www.youtube.com/embed/YszONjKpgg4">
+          <button class="lesson-preview preview-animation" type="button" aria-label="Play CSS Animations lesson">
+            <span class="lesson-duration">22:11</span>
+            <span class="play-button" aria-hidden="true">▶</span>
+            <div class="animation-demo"><i></i><i></i><i></i></div>
+          </button>
+          <div class="lesson-meta">
+            <span>CSS · Advanced</span><span>11 lessons</span>
+          </div>
+          <h3>CSS Motion &amp; Animation</h3>
+          <div class="lesson-progress"><i style="width:0%"></i></div>
+        </article>
+      </div>
+      <p class="no-results" hidden>No lessons match your search.</p>
+    </section>
+
+    <section class="paths container" id="paths">
+      <div class="paths-heading">
+        <p class="eyebrow"><span></span> Structured learning</p>
+        <h2>Choose a learning path</h2>
+      </div>
+      <div class="path-grid">
+        <article><span>01</span><div><h3>Frontend Foundations</h3><p>HTML, CSS, JavaScript</p></div><strong>42 lessons</strong></article>
+        <article><span>02</span><div><h3>React Developer</h3><p>Components, state, APIs</p></div><strong>36 lessons</strong></article>
+        <article><span>03</span><div><h3>Full Stack Builder</h3><p>Frontend to deployment</p></div><strong>58 lessons</strong></article>
+      </div>
+    </section>
+
+    <section class="community container" id="community">
+      <div>
+        <p class="eyebrow"><span></span> Join the community</p>
+        <h2>Learn together. Build together.</h2>
+      </div>
+      <a class="button button-dark" href="mailto:hello@devacademy.example">Join DevAcademy <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> DevAcademy. Learn something new.</p>
+      <div class="socials"><a href="#">YouTube</a><a href="#">Discord</a></div>
+    </div>
+  </footer>
+
+  <dialog class="video-modal" aria-label="Video lesson">
+    <button class="modal-close" type="button" aria-label="Close video">×</button>
+    <h2 id="video-title">Lesson</h2>
+    <div class="video-frame"><iframe title="Video lesson player" allowfullscreen></iframe></div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
